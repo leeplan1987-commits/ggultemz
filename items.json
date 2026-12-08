@@ -2,8 +2,21 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "num": 3,
+      "id": "EP.3",
+      "name": "보아르 이지 전기포트 M1 접이식 분유포트 (휴대용)",
+      "summary": "외출·여행 때 분유 물, 접어서 기저귀 가방에 쏙 — 600ml 온도조절",
+      "price": "29,900원",
+      "reviews": "6,071",
+      "rating": "5.0",
+      "shipping": "로켓배송",
+      "image": "assets/ep3-boar-m1-foldable-kettle.png",
+      "link": "https://link.coupang.com/a/jjP1uuv72O",
+      "tags": ["육아꿀템", "분유포트", "휴대용분유포트", "여행필수템", "보아르"]
+    },
     {
       "num": 2,
       "id": "EP.2",
