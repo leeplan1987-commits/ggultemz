@@ -90,7 +90,8 @@
     display:flex;align-items:center;justify-content:space-between;
     margin:20px 2px 10px;font-size:12px;font-weight:700;color:#A08B74;letter-spacing:.01em;
   }
-  .count .fresh{font-weight:600;color:#C0AB93}
+  .count b{font-weight:800;color:#8A7458}
+  .count .fresh{font-weight:600;color:#BCA88F}
 
   /* ── 아이템 카드 ── */
   .list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
@@ -249,12 +250,13 @@
     if (shown.length) {
       emptyEl.hidden = true;
       countEl.innerHTML = q
-        ? '‘' + esc(input.value.trim()) + '’ 검색 결과 <span class="fresh">' + shown.length + '개</span>'
-        : '전체 <span class="fresh">' + items.length + '개</span> <span class="fresh">' + esc(data.updated || '') + ' 기준</span>';
+        ? '<span>‘' + esc(input.value.trim()) + '’ 검색 결과 <b>' + shown.length + '</b>개</span>'
+        : '<span>전체 <b>' + items.length + '</b>개</span>' +
+          (data.updated ? '<span class="fresh">' + esc(data.updated) + ' 기준</span>' : '');
     } else {
       emptyEl.hidden = false;
       emptyEl.innerHTML = '<span class="big">🍯</span><b>‘' + esc(input.value.trim()) + '’</b>에 맞는 꿀템이 없어요.<br>번호(예: EP.1)나 상품 이름 일부로 다시 찾아보세요.';
-      countEl.innerHTML = '검색 결과 <span class="fresh">0개</span>';
+      countEl.innerHTML = '<span>검색 결과 <b>0</b>개</span>';
     }
     clearBtn.classList.toggle('on', !!input.value);
   }
