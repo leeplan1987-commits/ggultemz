@@ -3,6 +3,9 @@
 인스타그램 `@ggul_temz` 프로필에 거는 링크 페이지.
 **공개 주소: https://leeplan1987-commits.github.io/ggultemz/**
 
+- 모바일 미리보기: https://leeplan1987-commits.github.io/ggultemz/preview.html
+- 전체 한 장 보기: https://leeplan1987-commits.github.io/ggultemz/preview.html?full=1
+
 ## 새 릴스 추가하는 법
 
 1. 상품 사진을 `assets/` 에 넣는다 (예: `assets/ep2-comet-mop.png`).
