@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF7E9">
+<title>꿀템즈 · 살림 &amp; 리빙 꿀템 모음 🍯</title>
+<meta name="description" content="릴스에서 소개한 살림·주방 꿀템을 번호(EP)나 상품명으로 찾아보세요. @ggul_temz">
+<link rel="icon" type="image/png" href="assets/ggul_temz_profile.png">
+<link rel="apple-touch-icon" href="assets/ggul_temz_profile.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="꿀템즈 · 살림 &amp; 리빙 꿀템 모음 🍯">
+<meta property="og:description" content="릴스에서 소개한 살림·주방 꿀템을 번호(EP)나 상품명으로 찾아보세요.">
+<meta property="og:image" content="https://leeplan1987-commits.github.io/ggultemz/assets/ggul_temz_profile.png">
+<meta property="og:url" content="https://leeplan1987-commits.github.io/ggultemz/">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --cream:#FFF7E9;
+    --butter:#FFE7B3;
+    --honey:#E9A23B;
+    --honey-deep:#C97C1E;
+    --ink:#3A2B1E;
+    --ink-soft:#7C6855;
+    --line:#F0E2CC;
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(120% 55% at 50% -8%, #FFEDC4 0%, rgba(255,237,196,0) 62%),
+      var(--cream);
+    line-height:1.55;
+    word-break:keep-all;
+    padding-bottom:calc(84px + env(safe-area-inset-bottom));
+    -webkit-tap-highlight-color:transparent;
+  }
+  .page{max-width:520px;margin:0 auto;padding:24px 18px 0}
+
+  /* ── 상단 프로필 ── */
+  .hero{text-align:center;padding:6px 0 2px}
+  .avatar{
+    width:84px;height:84px;border-radius:50%;object-fit:cover;display:inline-block;
+    box-shadow:0 0 0 3px #fff,0 0 0 6px var(--butter),0 12px 24px rgba(180,120,40,.18);
+    background:#fff;
+  }
+  h1{font-size:23px;line-height:1.3;letter-spacing:-.02em;margin:16px 0 3px;font-weight:800}
+  .tagline{margin:0;color:var(--ink-soft);font-size:13.5px;font-weight:600;letter-spacing:-.01em}
+  .ig-btn{
+    display:inline-flex;align-items:center;gap:6px;margin-top:15px;
+    padding:9px 16px 9px 13px;border-radius:999px;background:#fff;
+    border:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:700;
+    text-decoration:none;box-shadow:0 3px 10px rgba(160,110,50,.08);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .ig-btn:active{transform:scale(.975);box-shadow:0 1px 4px rgba(160,110,50,.1)}
+  .ig-btn svg{flex:none}
+  .ig-btn .handle{color:var(--honey-deep)}
+
+  /* ── 검색 ── */
+  .search{position:relative;margin:22px 0 0}
+  .search .icon{
+    position:absolute;left:15px;top:50%;transform:translateY(-50%);
+    color:#B79A73;pointer-events:none;display:flex;
+  }
+  .search input{
+    width:100%;padding:15px 46px 15px 44px;border-radius:16px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-size:15px;font-family:inherit;font-weight:600;
+    box-shadow:0 5px 16px rgba(160,110,50,.08);
+    appearance:none;-webkit-appearance:none;transition:border-color .15s, box-shadow .15s;
+  }
+  .search input::placeholder{color:#B9A692;font-weight:500}
+  .search input:focus{outline:none;border-color:var(--honey);box-shadow:0 0 0 4px rgba(233,162,59,.16)}
+  .search input::-webkit-search-cancel-button{display:none}
+  .clear{
+    position:absolute;right:9px;top:50%;transform:translateY(-50%);
+    width:28px;height:28px;border:0;border-radius:50%;background:#F3E7D4;
+    color:#8A7458;font-size:13px;line-height:1;cursor:pointer;display:none;
+    align-items:center;justify-content:center;padding:0;
+  }
+  .clear.on{display:flex}
+
+  /* ── 결과 수 ── */
+  .count{
+    display:flex;align-items:center;justify-content:space-between;
+    margin:20px 2px 10px;font-size:12px;font-weight:700;color:#A08B74;letter-spacing:.01em;
+  }
+  .count .fresh{font-weight:600;color:#C0AB93}
+
+  /* ── 아이템 카드 ── */
+  .list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+  .card{
+    background:#fff;border:1px solid rgba(240,226,204,.9);border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:0 12px 28px rgba(150,100,40,.10),0 1px 0 rgba(255,255,255,.9) inset;
+  }
+  .thumb{position:relative;aspect-ratio:1/1;background:#FBF3E5;overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .ep{
+    position:absolute;left:12px;top:12px;padding:5px 11px;border-radius:999px;
+    background:rgba(58,43,30,.86);color:#FFF3DC;font-size:11.5px;font-weight:800;
+    letter-spacing:.07em;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  }
+  .body{padding:16px 16px 17px}
+  .name{margin:0 0 10px;font-size:16.5px;line-height:1.42;font-weight:800;letter-spacing:-.015em}
+  .summary{
+    margin:0 0 13px;padding:9px 12px;border-radius:0 10px 10px 0;
+    border-left:3px solid var(--butter);background:#FFF8EA;
+    font-size:13.5px;line-height:1.55;color:#6E5A46;font-weight:600;
+  }
+  .meta{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 7px;
+    margin:0 0 15px;font-size:12.5px;font-weight:600;color:var(--ink-soft);
+  }
+  .meta .price{font-size:14.5px;font-weight:800;color:var(--honey-deep);letter-spacing:-.01em}
+  .meta .star{color:var(--honey-deep)}
+  .meta .dot{color:#DCC9AE;font-size:11px}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    width:100%;padding:14px 12px;border-radius:14px;
+    background:linear-gradient(180deg,#F7BC61,#E9922C);
+    color:#fff;font-size:15px;font-weight:800;letter-spacing:-.01em;
+    text-decoration:none;box-shadow:0 7px 16px rgba(220,140,40,.26);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .cta:active{transform:translateY(1px);box-shadow:0 3px 8px rgba(220,140,40,.24)}
+  .cta svg{flex:none;margin-top:1px}
+
+  /* ── 빈 결과 / 로딩 ── */
+  .empty{text-align:center;padding:44px 16px;color:#A08B74;font-size:13.5px;font-weight:600}
+  .empty .big{display:block;font-size:34px;margin-bottom:10px}
+  .empty b{color:var(--ink)}
+
+  /* ── 하단 고정 안내 ── */
+  .disclosure{
+    position:fixed;left:0;right:0;bottom:0;z-index:10;
+    padding:9px 16px calc(9px + env(safe-area-inset-bottom));
+    background:rgba(255,250,240,.95);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+    font-size:10.5px;line-height:1.5;color:#8A7460;text-align:center;
+  }
+  .disclosure p{max-width:520px;margin:0 auto}
+
+  mark{background:#FFE7B3;color:inherit;border-radius:4px;padding:0 2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <img class="avatar" src="assets/ggul_temz_profile.png" alt="꿀템즈 @ggul_temz 프로필 사진" width="84" height="84">
+    <h1>꿀템즈</h1>
+    <p class="tagline">살림 &amp; 리빙 꿀템 모음 🍯</p>
+    <a class="ig-btn" href="https://www.instagram.com/ggul_temz/" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C97C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#C97C1E" stroke="none"/></svg>
+      인스타그램 <span class="handle">@ggul_temz</span>
+    </a>
+
+    <div class="search">
+      <span class="icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="7"/><path d="M16 16l4.6 4.6"/></svg>
+      </span>
+      <label class="sr-only" for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">상품 검색</label>
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="EP.1 또는 슬라이딩 선반 검색">
+      <button id="clear" class="clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="count" id="count" aria-live="polite">&nbsp;</div>
+    <ul class="list" id="list"></ul>
+    <div class="empty" id="empty" hidden></div>
+  </main>
+</div>
+
+<footer class="disclosure">
+  <p>이 페이지의 상품 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</footer>
+
+<script>
+(function () {
+  var listEl = document.getElementById('list');
+  var emptyEl = document.getElementById('empty');
+  var countEl = document.getElementById('count');
+  var input = document.getElementById('q');
+  var clearBtn = document.getElementById('clear');
+  var data = { items: [] };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function norm(s) {
+    return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ' ').trim();
+  }
+  function searchable(it) {
+    var n = it.num;
+    var aliases = ['ep.' + n, 'ep' + n, n + '화', 'ep' + n + '화'];
+    if (typeof n === 'number' && n < 10) aliases.push('ep.0' + n, 'ep0' + n);
+    return norm([it.id, it.name, it.summary, it.price, it.reviews, (it.tags || []).join(' ')].concat(aliases).join(' '));
+  }
+  function highlight(text, q) {
+    var safe = esc(text);
+    if (!q) return safe;
+    var plain = String(text);
+    var idx = norm(plain).indexOf(q);
+    if (idx < 0) return safe;
+    // 원문 기준 위치가 소문자 변환과 같다고 보고 그대로 자른다(한국어·숫자 위주).
+    return esc(plain.slice(0, idx)) + '<mark>' + esc(plain.slice(idx, idx + q.length)) + '</mark>' + esc(plain.slice(idx + q.length));
+  }
+  function metaHtml(it) {
+    var parts = [];
+    if (it.price) parts.push('<span class="price">' + esc(it.price) + '</span>');
+    if (it.reviews) parts.push('<span>리뷰 ' + esc(it.reviews) + '개</span>');
+    if (it.rating) parts.push('<span class="star">★' + esc(it.rating) + '</span>');
+    if (it.shipping) parts.push('<span>' + esc(it.shipping) + '</span>');
+    return parts.join('<span class="dot" aria-hidden="true">·</span>');
+  }
+
+  function render() {
+    var q = norm(input.value);
+    var items = data.items.slice().sort(function (a, b) { return (b.num || 0) - (a.num || 0); });
+    var shown = items.filter(function (it) { return !q || searchable(it).indexOf(q) > -1; });
+
+    listEl.innerHTML = shown.map(function (it) {
+      return '<li class="card">' +
+        '<div class="thumb">' +
+          (it.id ? '<span class="ep">' + esc(it.id) + '</span>' : '') +
+          '<img src="' + esc(it.image) + '" alt="' + esc(it.name) + '" width="628" height="628" loading="lazy" decoding="async">' +
+        '</div>' +
+        '<div class="body">' +
+          '<h2 class="name">' + highlight(it.name, q) + '</h2>' +
+          (it.summary ? '<p class="summary">' + highlight(it.summary, q) + '</p>' : '') +
+          '<p class="meta">' + metaHtml(it) + '</p>' +
+          '<a class="cta" href="' + esc(it.link) + '" target="_blank" rel="noopener">쿠팡에서 최저가 보기' +
+            '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12M13 6l6 6-6 6"/></svg>' +
+          '</a>' +
+        '</div>' +
+      '</li>';
+    }).join('');
+
+    if (shown.length) {
+      emptyEl.hidden = true;
+      countEl.innerHTML = q
+        ? '‘' + esc(input.value.trim()) + '’ 검색 결과 <span class="fresh">' + shown.length + '개</span>'
+        : '전체 <span class="fresh">' + items.length + '개</span> <span class="fresh">' + esc(data.updated || '') + ' 기준</span>';
+    } else {
+      emptyEl.hidden = false;
+      emptyEl.innerHTML = '<span class="big">🍯</span><b>‘' + esc(input.value.trim()) + '’</b>에 맞는 꿀템이 없어요.<br>번호(예: EP.1)나 상품 이름 일부로 다시 찾아보세요.';
+      countEl.innerHTML = '검색 결과 <span class="fresh">0개</span>';
+    }
+    clearBtn.classList.toggle('on', !!input.value);
+  }
+
+  input.addEventListener('input', render);
+  input.addEventListener('search', render);
+  clearBtn.addEventListener('click', function () {
+    input.value = '';
+    input.focus();
+    render();
+  });
+
+  countEl.innerHTML = '꿀템을 불러오는 중…';
+  fetch('items.json?v=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (json) {
+      data = json;
+      render();
+    })
+    .catch(function () {
+      countEl.textContent = '';
+      emptyEl.hidden = false;
+      emptyEl.innerHTML = '<span class="big">🍯</span>목록을 불러오지 못했어요.<br>잠시 뒤 새로고침해 주세요.';
+    });
+})();
+</script>
+</body>
+</html>
