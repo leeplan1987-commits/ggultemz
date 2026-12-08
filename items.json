@@ -5,6 +5,18 @@
   "updated": "2026-12-08",
   "items": [
     {
+      "num": 2,
+      "id": "EP.2",
+      "name": "아가드 유아 네일트리머 (아기 전동 손톱깎이)",
+      "summary": "아기 손톱, 가위 대신 갈아서 다듬기 — 손가락 찔릴 걱정 없이",
+      "price": "17,900원",
+      "reviews": "1,684",
+      "shipping": "로켓배송",
+      "image": "assets/ep2-agard-nail-trimmer.png",
+      "link": "https://link.coupang.com/a/jjn0LZkrTw",
+      "tags": ["육아꿀템", "출산준비", "아기손톱", "네일트리머", "아가드"]
+    },
+    {
       "num": 1,
       "id": "EP.1",
       "name": "라임키친 무타공 접착식 다용도 슬라이딩 선반",
