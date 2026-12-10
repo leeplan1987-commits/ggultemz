@@ -2,8 +2,20 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "num": 4,
+      "id": "EP.4",
+      "name": "말랑하니 뒤집으면 꺼지는 국민 수유등 (무드등)",
+      "summary": "새벽 수유·기저귀 갈이엔 은은한 빛 — 뒤집으면 켜지고 다시 뒤집으면 꺼져요",
+      "price": "18,900원",
+      "reviews": "6,800",
+      "shipping": "무료배송",
+      "image": "assets/ep4-mallanghani-nursing-lamp.png",
+      "link": "https://link.coupang.com/a/jmHKxQ7dw4",
+      "tags": ["육아꿀템", "출산준비", "수유등", "무드등", "말랑하니"]
+    },
     {
       "num": 3,
       "id": "EP.3",
