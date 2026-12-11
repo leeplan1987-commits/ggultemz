@@ -2,8 +2,21 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "num": 5,
+      "id": "EP.5",
+      "name": "홈스타 세탁조 클리너 버블워시 (200g x 4개)",
+      "summary": "빨래했는데 꿉꿉한 냄새 — 물에 닿으면 발포 거품이 보글보글 올라와요",
+      "price": "16,610원",
+      "reviews": "21,000+",
+      "rating": "4.5",
+      "shipping": "로켓배송",
+      "image": "assets/ep5-homestar-tub-cleaner.png",
+      "link": "https://link.coupang.com/a/jonrEUZ1Xg",
+      "tags": ["살림꿀템", "세탁조청소", "세탁조클리너", "통세척", "홈스타"]
+    },
     {
       "num": 4,
       "id": "EP.4",
