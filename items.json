@@ -2,8 +2,26 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "num": 6,
+      "id": "EP.6",
+      "name": "마니또 코지 유모차 핸드머프 멜란지 분리형 (좌우 한 쌍)",
+      "summary": "겨울 유모차는 손이 먼저 시려요 — 손잡이에 끼워 두고 손을 넣어 미는 방한 머프",
+      "price": "22,910원",
+      "reviews": "660+",
+      "shipping": "로켓배송",
+      "image": "assets/ep6-manitto-stroller-handmuff.png",
+      "link": "https://link.coupang.com/a/jp140eSFgW",
+      "tags": [
+        "육아꿀템",
+        "겨울육아템",
+        "유모차장갑",
+        "핸드머프",
+        "마니또"
+      ]
+    },
     {
       "num": 5,
       "id": "EP.5",
@@ -15,7 +33,13 @@
       "shipping": "로켓배송",
       "image": "assets/ep5-homestar-tub-cleaner.png",
       "link": "https://link.coupang.com/a/jonrEUZ1Xg",
-      "tags": ["살림꿀템", "세탁조청소", "세탁조클리너", "통세척", "홈스타"]
+      "tags": [
+        "살림꿀템",
+        "세탁조청소",
+        "세탁조클리너",
+        "통세척",
+        "홈스타"
+      ]
     },
     {
       "num": 4,
@@ -27,7 +51,13 @@
       "shipping": "무료배송",
       "image": "assets/ep4-mallanghani-nursing-lamp.png",
       "link": "https://link.coupang.com/a/jmHKxQ7dw4",
-      "tags": ["육아꿀템", "출산준비", "수유등", "무드등", "말랑하니"]
+      "tags": [
+        "육아꿀템",
+        "출산준비",
+        "수유등",
+        "무드등",
+        "말랑하니"
+      ]
     },
     {
       "num": 3,
@@ -40,7 +70,13 @@
       "shipping": "로켓배송",
       "image": "assets/ep3-boar-m1-foldable-kettle.png",
       "link": "https://link.coupang.com/a/jjP1uuv72O",
-      "tags": ["육아꿀템", "분유포트", "휴대용분유포트", "여행필수템", "보아르"]
+      "tags": [
+        "육아꿀템",
+        "분유포트",
+        "휴대용분유포트",
+        "여행필수템",
+        "보아르"
+      ]
     },
     {
       "num": 2,
@@ -52,7 +88,13 @@
       "shipping": "로켓배송",
       "image": "assets/ep2-agard-nail-trimmer.png",
       "link": "https://link.coupang.com/a/jjn0LZkrTw",
-      "tags": ["육아꿀템", "출산준비", "아기손톱", "네일트리머", "아가드"]
+      "tags": [
+        "육아꿀템",
+        "출산준비",
+        "아기손톱",
+        "네일트리머",
+        "아가드"
+      ]
     },
     {
       "num": 1,
@@ -65,7 +107,13 @@
       "shipping": "로켓배송",
       "image": "assets/ep1-lime-sliding-shelf.png",
       "link": "https://link.coupang.com/a/ji5FeBwtCS",
-      "tags": ["주방정리", "수납", "무타공", "선반", "라임키친"]
+      "tags": [
+        "주방정리",
+        "수납",
+        "무타공",
+        "선반",
+        "라임키친"
+      ]
     }
   ]
 }
