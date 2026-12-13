@@ -2,8 +2,26 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "num": 7,
+      "id": "EP.7",
+      "name": "코멧 물기제거기 (2개 세트)",
+      "summary": "겨울 창문 결로, 샤워 후 욕실 물기 — 넓은 고무 날로 한 번에 쓱 미는 물기제거기",
+      "price": "9,350원",
+      "reviews": "8,999",
+      "shipping": "로켓배송",
+      "image": "assets/ep7-comet-squeegee.png",
+      "link": "https://link.coupang.com/a/jrGtjspfcO",
+      "tags": [
+        "살림꿀템",
+        "물기제거기",
+        "겨울청소",
+        "욕실청소",
+        "코멧"
+      ]
+    },
     {
       "num": 6,
       "id": "EP.6",
