@@ -2,8 +2,26 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "num": 8,
+      "id": "EP.8",
+      "name": "리틀클라우드 아기 접이식 욕조 (베이지)",
+      "summary": "욕실이 좁아도 다리로 세워 쓰고, 안 쓸 땐 접어서 보관 — 1세~6세 460×830mm",
+      "price": "21,400원",
+      "reviews": "1,945",
+      "shipping": "로켓배송",
+      "image": "assets/ep8-littlecloud-baby-bath.png",
+      "link": "https://link.coupang.com/a/jtlmAbnp1g",
+      "tags": [
+        "육아꿀템",
+        "출산준비",
+        "아기욕조",
+        "접이식욕조",
+        "리틀클라우드"
+      ]
+    },
     {
       "num": 7,
       "id": "EP.7",
