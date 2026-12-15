@@ -2,8 +2,26 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "num": 9,
+      "id": "EP.9",
+      "name": "두리펀 엘린 특대형 빨래건조대 6단",
+      "summary": "겨울 실내건조, 6단에 바퀴까지 — 1460×640×1405mm 스테인리스 특대형",
+      "price": "24,900원",
+      "reviews": "36,503",
+      "shipping": "로켓배송",
+      "image": "assets/ep9-duripun-drying-rack.jpg",
+      "link": "https://link.coupang.com/a/ju0L9klLwW",
+      "tags": [
+        "생활꿀템",
+        "빨래건조대",
+        "실내건조",
+        "겨울살림",
+        "두리펀"
+      ]
+    },
     {
       "num": 8,
       "id": "EP.8",
