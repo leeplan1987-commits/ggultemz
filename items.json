@@ -2,8 +2,26 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "num": 11,
+      "id": "EP.11",
+      "name": "아텍스 실리콘 외풍차단 문풍지 테이프 반투명 (45mm × 5m, 1개)",
+      "summary": "창문 닫아도 창틀 틈으로 들어오는 찬바람 — 반투명 실리콘 테이프로 붙여서 막는 겨울 살림",
+      "price": "3,000원",
+      "reviews": "6,464",
+      "shipping": "로켓배송",
+      "image": "assets/ep11-atex-munpungji.jpg",
+      "link": "https://link.coupang.com/a/jyj9WDGGXs",
+      "tags": [
+        "생활꿀템",
+        "문풍지",
+        "겨울살림",
+        "단열",
+        "아텍스"
+      ]
+    },
     {
       "num": 10,
       "id": "EP.10",
