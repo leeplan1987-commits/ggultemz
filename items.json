@@ -2,8 +2,26 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "num": 12,
+      "id": "EP.12",
+      "name": "스노우베어 수동유축기 (모유저장팩 5매 + 일회용 수유패드 10매)",
+      "summary": "출산 준비물로 챙기는 수동유축기 — 모유저장팩 5매, 일회용 수유패드 10매까지 한 세트 · 전원 없이 쓰는 수동식",
+      "price": "29,900원",
+      "reviews": "",
+      "shipping": "로켓배송",
+      "image": "assets/ep12-snowbear-pump.jpg",
+      "link": "https://link.coupang.com/a/jzuYuIBUqG",
+      "tags": [
+        "육아꿀템",
+        "출산준비",
+        "수동유축기",
+        "모유저장팩",
+        "스노우베어"
+      ]
+    },
     {
       "num": 11,
       "id": "EP.11",
