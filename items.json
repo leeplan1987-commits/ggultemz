@@ -2,8 +2,27 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "num": 19,
+      "id": "EP.19",
+      "name": "세타필 베이비 데일리 로션, 400ml, 1개",
+      "summary": "아기 목욕 끝난 뒤 보습 — 시어버터·비타민 E·프로비타민 B5 함유, 민감한 아기 피부를 위한 더마톨로지컬 테스트, 400ml 펌프형, 100ml당 2,900원, 로켓배송",
+      "price": "11,600원",
+      "reviews": "5977",
+      "rating": "4.8",
+      "shipping": "로켓배송",
+      "image": "assets/ep19-cetaphil-baby-lotion.jpg",
+      "link": "https://link.coupang.com/a/jK6hiVHueq",
+      "tags": [
+        "육아꿀템",
+        "아기로션",
+        "세타필베이비",
+        "출산준비물",
+        "겨울육아"
+      ]
+    },
     {
       "num": 18,
       "id": "EP.18",
