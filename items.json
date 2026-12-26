@@ -2,8 +2,27 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "num": 20,
+      "id": "EP.20",
+      "name": "비앤비 액상형 젖병세정제 허브그린향, 600ml, 1개",
+      "summary": "새벽 수유 끝 쌓인 젖병 세정 - 100% 식품 첨가물·유해의심성분 14종 무첨가, 경구독성 테스트 완료·피부 비자극, 유단백질 제거 탁월, 600ml 펌프형, 100ml당 983원, 로켓배송",
+      "price": "5,900원",
+      "reviews": "28635",
+      "rating": "4.5",
+      "shipping": "로켓배송",
+      "image": "assets/ep20-bnb-bottle-cleanser.jpg",
+      "link": "https://link.coupang.com/a/jMOpFTGe60",
+      "tags": [
+        "육아꿀템",
+        "젖병세정제",
+        "비앤비",
+        "출산준비물",
+        "신생아용품"
+      ]
+    },
     {
       "num": 19,
       "id": "EP.19",
