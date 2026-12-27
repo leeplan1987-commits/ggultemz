@@ -2,8 +2,27 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "num": 22,
+      "id": "EP.22",
+      "name": "마이비 얼룩제거제, 330ml, 1개",
+      "summary": "출산 준비·육아 세탁 - 7종 효소·중성세제 스프레이형 아기 옷 얼룩제거제, 분유·이유식·똥 얼룩에 뿌려서 세탁, 330ml, 10,680원, 로켓배송",
+      "price": "10,680원",
+      "reviews": "31757",
+      "rating": "4.7",
+      "shipping": "로켓배송",
+      "image": "assets/ep22-maibi-stain-remover.jpg",
+      "link": "https://link.coupang.com/a/jOu8hTF1DU",
+      "tags": [
+        "출산준비물",
+        "육아꿀템",
+        "아기얼룩제거제",
+        "마이비얼룩제거제",
+        "아기세탁"
+      ]
+    },
     {
       "num": 21,
       "id": "EP.21",
