@@ -34,6 +34,25 @@ cd work/sidehustle/affiliate/ggultemz-site
 git add . && git commit -m "Add EP.2" && git push
 ```
 
+### 묶음 회차(한 편에 3종) 추가하는 법
+
+`items.json` 항목에 `products` 배열을 넣으면 카드에 상품별 버튼이 나온다(묶음 회차 전용). `link`에는 첫 상품 링크를 백업으로 둔다. 카드 이미지는 커버에서 1:1로 잘라 `assets/`에 넣는다.
+
+```json
+{
+  "num": 24,
+  "id": "EP.24",
+  "name": "한파 아기 외출 3종 - ...",
+  "summary": "...",
+  "image": "assets/ep24-winter-outing-top3.jpg",
+  "link": "https://link.coupang.com/a/...",
+  "products": [
+    {"short": "유모차 핸드머프", "name": "상품 이름 그대로", "price": "22,910원", "meta": "리뷰 660개대 · 로켓배송", "link": "https://link.coupang.com/a/..."}
+  ],
+  "tags": ["출산준비물", "육아꿀템"]
+}
+```
+
 ## 규칙
 
 - 링크는 쿠팡 파트너스 단축 링크(`https://link.coupang.com/a/...`)만. 원본 상품 URL 금지.

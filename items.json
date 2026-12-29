@@ -2,8 +2,126 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "num": 26,
+      "id": "EP.26",
+      "name": "출산 가방 필수 3템 - 스노우베어 수동유축기 · 네이쳐러브메레 수유패드 · 모윰 마카롱 쪽쪽이",
+      "summary": "출산 준비·육아 - 출산 가방에 같이 넣는 3종: 모유저장팩 5매·일회용 수유패드 10매가 함께 든 수동유축기, 100+2매입 수유패드, 전용 케이스까지 한 세트인 1단계 쪽쪽이",
+      "image": "assets/ep26-hospital-bag-top3.jpg",
+      "link": "https://link.coupang.com/a/jzuYuIBUqG",
+      "products": [
+        {
+          "short": "수동유축기",
+          "name": "스노우베어 수동유축기 (모유저장팩 5매 + 일회용 수유패드 10매), 1개",
+          "price": "29,900원",
+          "meta": "로켓배송",
+          "link": "https://link.coupang.com/a/jzuYuIBUqG"
+        },
+        {
+          "short": "수유패드",
+          "name": "네이쳐러브메레 오리지널 수유패드 102개입(100+2매입), 1개",
+          "price": "7,900원",
+          "meta": "리뷰 9,398개 · ★5.0 · 로켓배송",
+          "link": "https://link.coupang.com/a/jJONxyO9qm"
+        },
+        {
+          "short": "마카롱 쪽쪽이",
+          "name": "모윰 올 실리콘 마카롱 쪽쪽이 + 전용 케이스, 1단계(1~3개월), 망고샤베트, 1세트",
+          "price": "13,900원",
+          "meta": "리뷰 30,655개 · ★4.9 · 로켓배송",
+          "link": "https://link.coupang.com/a/jIpRsGX1FZ"
+        }
+      ],
+      "tags": [
+        "출산준비물",
+        "육아꿀템",
+        "출산가방",
+        "수동유축기",
+        "수유패드",
+        "쪽쪽이"
+      ]
+    },
+    {
+      "num": 25,
+      "id": "EP.25",
+      "name": "새벽 수유 3종 세트 - 국민 수유등 · 네이쳐러브메레 수유패드 · 모윰 마카롱 쪽쪽이",
+      "summary": "출산 준비·육아 - 침대 옆에 두는 새벽 수유 3종: 뒤집으면 켜지고 꺼지는 USB 충전식 수유등, 100+2매입 수유패드, 전용 케이스까지 한 세트인 1단계 쪽쪽이",
+      "image": "assets/ep25-night-feeding-top3.jpg",
+      "link": "https://link.coupang.com/a/jmHKxQ7dw4",
+      "products": [
+        {
+          "short": "국민 수유등",
+          "name": "말랑하니 뒤집으면 꺼지는 국민 수유등, 우드 + 주광색",
+          "price": "18,900원",
+          "meta": "리뷰 6,800개 · 무료배송",
+          "link": "https://link.coupang.com/a/jmHKxQ7dw4"
+        },
+        {
+          "short": "수유패드",
+          "name": "네이쳐러브메레 오리지널 수유패드 102개입(100+2매입), 1개",
+          "price": "7,900원",
+          "meta": "리뷰 9,398개 · ★5.0 · 로켓배송",
+          "link": "https://link.coupang.com/a/jJONxyO9qm"
+        },
+        {
+          "short": "마카롱 쪽쪽이",
+          "name": "모윰 올 실리콘 마카롱 쪽쪽이 + 전용 케이스, 1단계(1~3개월), 망고샤베트, 1세트",
+          "price": "13,900원",
+          "meta": "리뷰 30,655개 · ★4.9 · 로켓배송",
+          "link": "https://link.coupang.com/a/jIpRsGX1FZ"
+        }
+      ],
+      "tags": [
+        "출산준비물",
+        "육아꿀템",
+        "새벽수유",
+        "수유등",
+        "수유패드",
+        "쪽쪽이"
+      ]
+    },
+    {
+      "num": 24,
+      "id": "EP.24",
+      "name": "한파 아기 외출 3종 - 마니또 유모차 핸드머프 · 보아르 접이식 분유포트 · 프로그 기저귀봉투",
+      "summary": "출산 준비·육아 - 영하 8도 한파에 아기 데리고 외출할 때 챙기는 3종: 분리형 유모차 핸드머프, 접이식 600ml 분유포트, 베이비파우더향 기저귀봉투 100매×2개",
+      "image": "assets/ep24-winter-outing-top3.jpg",
+      "link": "https://link.coupang.com/a/jp140eSFgW",
+      "products": [
+        {
+          "short": "유모차 핸드머프",
+          "name": "마니또 코지 유모차 핸드머프 멜란지 분리형, 블랙, 1세트",
+          "price": "22,910원",
+          "meta": "리뷰 660개대 · 로켓배송",
+          "link": "https://link.coupang.com/a/jp140eSFgW"
+        },
+        {
+          "short": "접이식 분유포트",
+          "name": "보아르 이지 전기포트 M1 접이식 분유포트, VPEP-006IV",
+          "price": "29,900원",
+          "meta": "리뷰 6,071개 · ★5.0 · 로켓배송",
+          "link": "https://link.coupang.com/a/jjP1uuv72O"
+        },
+        {
+          "short": "기저귀봉투",
+          "name": "프로그 향기나는 기저귀봉투 베이비파우더향 100p, 2개",
+          "price": "5,560원",
+          "meta": "리뷰 5,698개 · 로켓배송",
+          "link": "https://link.coupang.com/a/jwFITPojMO"
+        }
+      ],
+      "tags": [
+        "출산준비물",
+        "육아꿀템",
+        "겨울육아템",
+        "아기외출",
+        "유모차핸드머프",
+        "분유포트",
+        "기저귀봉투"
+      ]
+    },
     {
       "num": 23,
       "id": "EP.23",

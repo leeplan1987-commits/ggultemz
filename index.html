@@ -132,6 +132,13 @@
   .cta:active{transform:translateY(1px);box-shadow:0 3px 8px rgba(220,140,40,.24)}
   .cta svg{flex:none;margin-top:1px}
 
+  /* ── 묶음 회차(3종) 상품 버튼 ── */
+  .bundle-list{display:grid;gap:10px}
+  .bundle-item{padding:11px 12px 12px;border-radius:15px;border:1px solid var(--line);background:#FFFBF3}
+  .bundle-item .b-name{margin:0 0 2px;font-size:13.5px;line-height:1.42;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+  .bundle-item .b-meta{margin:0 0 9px;font-size:12px;font-weight:600;color:var(--ink-soft)}
+  .bundle-item .cta{padding:10px 12px;font-size:13.5px;border-radius:11px;box-shadow:0 4px 10px rgba(220,140,40,.2)}
+
   /* ── 빈 결과 / 로딩 ── */
   .empty{text-align:center;padding:44px 16px;color:#A08B74;font-size:13.5px;font-weight:600}
   .empty .big{display:block;font-size:34px;margin-bottom:10px}
@@ -205,7 +212,8 @@
     var n = it.num;
     var aliases = ['ep.' + n, 'ep' + n, n + '화', 'ep' + n + '화'];
     if (typeof n === 'number' && n < 10) aliases.push('ep.0' + n, 'ep0' + n);
-    return norm([it.id, it.name, it.summary, it.price, it.reviews, (it.tags || []).join(' ')].concat(aliases).join(' '));
+    var bundleText = (it.products || []).map(function (p) { return [p.name, p.short, p.price, p.meta].join(' '); }).join(' ');
+    return norm([it.id, it.name, it.summary, it.price, it.reviews, bundleText, (it.tags || []).join(' ')].concat(aliases).join(' '));
   }
   function highlight(text, q) {
     var safe = esc(text);
@@ -217,12 +225,33 @@
     return esc(plain.slice(0, idx)) + '<mark>' + esc(plain.slice(idx, idx + q.length)) + '</mark>' + esc(plain.slice(idx + q.length));
   }
   function metaHtml(it) {
+    if (it.products && it.products.length) {
+      return '<span class="price">' + it.products.length + '종 묶음</span>' +
+        '<span class="dot" aria-hidden="true">·</span><span>상품별 링크 ' + it.products.length + '개</span>';
+    }
     var parts = [];
     if (it.price) parts.push('<span class="price">' + esc(it.price) + '</span>');
     if (it.reviews) parts.push('<span>리뷰 ' + esc(it.reviews) + '개</span>');
     if (it.rating) parts.push('<span class="star">★' + esc(it.rating) + '</span>');
     if (it.shipping) parts.push('<span>' + esc(it.shipping) + '</span>');
     return parts.join('<span class="dot" aria-hidden="true">·</span>');
+  }
+
+  var arrowSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12M13 6l6 6-6 6"/></svg>';
+
+  function ctaHtml(it) {
+    if (it.products && it.products.length) {
+      return '<div class="bundle-list">' + it.products.map(function (p, i) {
+        var sub = [p.price, p.meta].filter(Boolean).join(' · ');
+        var btn = (i + 1) + '. ' + (p.short || p.name || '상품') + ' 쿠팡에서 보기';
+        return '<div class="bundle-item">' +
+          '<p class="b-name">' + esc(p.name || p.short) + '</p>' +
+          (sub ? '<p class="b-meta">' + esc(sub) + '</p>' : '') +
+          '<a class="cta" href="' + esc(p.link) + '" target="_blank" rel="noopener">' + esc(btn) + arrowSvg + '</a>' +
+        '</div>';
+      }).join('') + '</div>';
+    }
+    return '<a class="cta" href="' + esc(it.link) + '" target="_blank" rel="noopener">쿠팡에서 최저가 보기' + arrowSvg + '</a>';
   }
 
   function render() {
@@ -240,9 +269,7 @@
           '<h2 class="name">' + highlight(it.name, q) + '</h2>' +
           (it.summary ? '<p class="summary">' + highlight(it.summary, q) + '</p>' : '') +
           '<p class="meta">' + metaHtml(it) + '</p>' +
-          '<a class="cta" href="' + esc(it.link) + '" target="_blank" rel="noopener">쿠팡에서 최저가 보기' +
-            '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12M13 6l6 6-6 6"/></svg>' +
-          '</a>' +
+          ctaHtml(it) +
         '</div>' +
       '</li>';
     }).join('');
