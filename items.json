@@ -2,8 +2,27 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "num": 30,
+      "id": "EP.30",
+      "name": "이고진 미니 짐볼, 라벤더아이스, 20cm",
+      "summary": "출산·산후 홈트 - 거실 한구석에서 무릎·발목 사이에 끼워 코어 운동하기 좋은 20cm 미니 짐볼, 라벤더아이스, 4,200원, 로켓배송",
+      "price": "4,200원",
+      "reviews": "1728",
+      "rating": "4.5",
+      "shipping": "로켓배송",
+      "image": "assets/ep30-egojin-mini-gymball.jpg",
+      "link": "https://link.coupang.com/a/jSOFKjP2NU",
+      "tags": [
+        "육아꿀템",
+        "미니짐볼",
+        "산후운동",
+        "홈트용품",
+        "이고진"
+      ]
+    },
     {
       "num": 29,
       "id": "EP.29",
