@@ -2,8 +2,27 @@
   "handle": "@ggul_temz",
   "title": "꿀템즈 · 살림 & 리빙 꿀템 모음 🍯",
   "instagram": "https://www.instagram.com/ggul_temz/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "num": 31,
+      "id": "EP.31",
+      "name": "코멧 스포츠 프리미엄 논슬립 아령, 1kg × 2개, 베이비 핑크",
+      "summary": "출산·산후 홈트 - 아기 낮잠 든 틈에 거실에서 가볍게 시작하는 PVC 논슬립 아령 1kg × 2개, 베이비 핑크, 6,190원, 로켓배송",
+      "price": "6,190원",
+      "reviews": "6014",
+      "rating": "4.8",
+      "shipping": "로켓배송",
+      "image": "assets/ep31-comet-dumbbell.jpg",
+      "link": "https://link.coupang.com/a/jSOKFROM1c",
+      "tags": [
+        "육아꿀템",
+        "아령",
+        "산후운동",
+        "홈트용품",
+        "코멧"
+      ]
+    },
     {
       "num": 30,
       "id": "EP.30",
